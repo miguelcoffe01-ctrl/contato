@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Landing Pages profissionais, modernas e estratégicas para apresentar seu negócio e transformar visitantes em contatos interessados. Projetos a partir de R$ 97,00.">
+  <meta property="og:title" content="Landing Pages profissionais | Miguel Alves">
+  <meta property="og:description" content="Uma presença digital profissional para o seu negócio. Conheça o processo e solicite um orçamento pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <title>Landing Pages profissionais | Miguel Alves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080808;
+      --panel: #101010;
+      --panel-2: #151515;
+      --line: rgba(255,255,255,.105);
+      --muted: #969696;
+      --text: #f4f4f2;
+      --white: #fff;
+      --max: 1160px;
+      --ease: cubic-bezier(.2,.75,.25,1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font-family: 'DM Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+      background: radial-gradient(ellipse at 50% -15%, rgba(255,255,255,.105), transparent 43%),
+                  radial-gradient(ellipse at 5% 45%, rgba(255,255,255,.035), transparent 35%),
+                  radial-gradient(ellipse at 100% 80%, rgba(255,255,255,.025), transparent 30%);
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    ::selection { color: #050505; background: #f1f1f1; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin-inline: auto; }
+    .grain { position: fixed; inset: 0; z-index: 20; pointer-events: none; opacity: .045; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E"); }
+    .topbar { position: sticky; top: 0; z-index: 30; border-bottom: 1px solid rgba(255,255,255,.07); background: rgba(8,8,8,.72); backdrop-filter: blur(18px); }
+    .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-family: Manrope, sans-serif; font-weight: 700; letter-spacing: -.04em; }
+    .brand-mark { width: 29px; height: 29px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.28); border-radius: 50%; font-size: 17px; color: #f5f5f5; box-shadow: 0 0 22px rgba(255,255,255,.08); }
+    .brand span:last-child { font-size: 15px; }
+    .nav-links { display: flex; align-items: center; gap: 32px; color: #aaa; font-size: 12px; }
+    .nav-links a { transition: color .25s ease; }
+    .nav-links a:hover { color: #fff; }
+    .nav-cta { display: inline-flex; align-items: center; gap: 9px; padding: 11px 17px; color: #090909; background: #f4f4f2; border-radius: 6px; font-size: 12px; font-weight: 700; transition: transform .25s var(--ease), background .25s ease; }
+    .nav-cta:hover { transform: translateY(-2px); background: #fff; }
+    .menu-toggle { display: none; width: 42px; height: 42px; color: #fff; border: 1px solid var(--line); background: #111; border-radius: 8px; cursor: pointer; }
+
+    .hero { min-height: 690px; display: grid; align-items: center; position: relative; padding: 104px 0 86px; isolation: isolate; }
+    .hero::before { content: ""; position: absolute; width: 780px; height: 540px; top: 4%; right: -18%; z-index: -2; border: 1px solid rgba(255,255,255,.075); border-radius: 50%; transform: rotate(-25deg); box-shadow: 0 0 0 55px rgba(255,255,255,.012), 0 0 0 110px rgba(255,255,255,.009); }
+    .hero::after { content: ""; position: absolute; width: 480px; height: 480px; top: 15%; right: 4%; z-index: -1; background: radial-gradient(circle, rgba(255,255,255,.11), rgba(255,255,255,.025) 25%, transparent 67%); filter: blur(18px); }
+    .hero-inner { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(280px,.9fr); align-items: center; gap: 36px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #bcbcbc; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #eee; box-shadow: 0 0 12px rgba(255,255,255,.8); }
+    h1,h2,h3,p { margin-top: 0; }
+    h1,h2,h3 { font-family: Manrope, sans-serif; }
+    h1 { max-width: 720px; margin: 25px 0 22px; font-size: clamp(48px, 6.5vw, 83px); line-height: .99; letter-spacing: -.075em; font-weight: 500; }
+    h1 .dim { color: #777; }
+    .hero-copy { max-width: 555px; color: #a4a4a4; font-size: 16px; line-height: 1.8; }
+    .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 13px; margin-top: 31px; }
+    .btn { min-height: 49px; display: inline-flex; justify-content: center; align-items: center; gap: 12px; padding: 0 20px; border-radius: 6px; font-size: 12px; font-weight: 700; transition: transform .25s var(--ease), background .25s ease, border-color .25s ease; }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-primary { color: #080808; background: #f1f1ef; border: 1px solid #f1f1ef; }
+    .btn-primary:hover { background: #fff; }
+    .btn-secondary { color: #e6e6e6; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.025); }
+    .btn-secondary:hover { border-color: rgba(255,255,255,.55); background: rgba(255,255,255,.07); }
+    .btn svg { width: 15px; height: 15px; }
+    .hero-note { margin-top: 58px; display: flex; gap: 24px; align-items: center; color: #777; font-size: 11px; }
+    .hero-note span { display: inline-flex; align-items: center; gap: 8px; }
+    .hero-note i { width: 4px; height: 4px; border-radius: 50%; background: #777; }
+    .hero-art { position: relative; min-height: 430px; display: grid; place-items: center; }
+    .orbital { position: absolute; width: min(100%, 430px); aspect-ratio: 1; border: 1px solid rgba(255,255,255,.11); border-radius: 50%; transform: rotate(-30deg) scaleY(.72); }
+    .orbital::before,.orbital::after { content: ""; position: absolute; inset: 25px -35px; border: 1px solid rgba(255,255,255,.08); border-radius: 50%; transform: rotate(65deg); }
+    .orbital::after { inset: 65px -65px; transform: rotate(-45deg); opacity: .7; }
+    .star { position: relative; width: 205px; aspect-ratio: 1; filter: drop-shadow(0 0 38px rgba(255,255,255,.22)); animation: float 7s ease-in-out infinite; }
+    .star svg { width: 100%; height: 100%; overflow: visible; }
+    .star-small { position: absolute; width: 65px; top: 40px; right: 18px; opacity: .82; animation: float 6s ease-in-out -2s infinite; }
+    .star-small.bottom { width: 34px; left: 42px; top: auto; right: auto; bottom: 55px; animation-delay: -4s; }
+    @keyframes float { 0%,100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-15px) rotate(4deg); } }
+
+    .trust-strip { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: rgba(255,255,255,.018); }
+    .trust-inner { min-height: 102px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .trust-label { color: #737373; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
+    .trust-items { display: flex; align-items: center; gap: clamp(22px,5vw,66px); color: #b1b1b1; font-family: Manrope,sans-serif; font-size: 13px; font-weight: 600; }
+    .trust-items span { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; }
+    .trust-items b { color: #eee; font-size: 17px; font-weight: 400; }
+
+    section.content-section { padding: 126px 0; position: relative; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 48px; }
+    .section-kicker { margin-bottom: 18px; color: #828282; font-size: 10px; text-transform: uppercase; letter-spacing: .16em; }
+    h2 { margin-bottom: 0; font-size: clamp(37px, 5vw, 61px); line-height: 1.04; letter-spacing: -.065em; font-weight: 500; }
+    .section-intro { max-width: 410px; margin-bottom: 4px; color: #929292; line-height: 1.8; font-size: 14px; }
+    .services-grid { display: grid; grid-template-columns: repeat(12,1fr); gap: 13px; }
+    .service-card { min-height: 220px; padding: 27px; position: relative; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.012) 55%,rgba(255,255,255,.025)); transition: transform .35s var(--ease), border-color .35s ease, background .35s ease; }
+    .service-card:hover { transform: translateY(-6px); border-color: rgba(255,255,255,.27); background: linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.02)); }
+    .service-card:nth-child(1),.service-card:nth-child(4) { grid-column: span 7; }
+    .service-card:nth-child(2),.service-card:nth-child(3) { grid-column: span 5; }
+    .card-index { color: #777; font-size: 10px; letter-spacing: .12em; }
+    .card-icon { width: 42px; height: 42px; display: grid; place-items: center; margin: 27px 0 24px; border: 1px solid rgba(255,255,255,.16); border-radius: 8px; color: #eee; background: rgba(255,255,255,.04); }
+    .card-icon svg { width: 19px; height: 19px; }
+    .service-card h3 { margin-bottom: 9px; font-size: 19px; letter-spacing: -.04em; font-weight: 600; }
+    .service-card p { max-width: 430px; margin-bottom: 0; color: #898989; font-size: 13px; line-height: 1.7; }
+
+    .statement { padding: 105px 0; background: #0e0e0e; border-block: 1px solid var(--line); overflow: hidden; }
+    .statement-inner { display: grid; grid-template-columns: .8fr 1.2fr; gap: 65px; align-items: center; }
+    .statement-art { min-height: 290px; display: grid; place-items: center; position: relative; border: 1px solid rgba(255,255,255,.08); border-radius: 12px; background: radial-gradient(circle at center,rgba(255,255,255,.09),transparent 56%),linear-gradient(135deg,#151515,#080808); overflow: hidden; }
+    .statement-art::before { content: ""; position: absolute; width: 260px; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.14); border-radius: 50%; box-shadow: 0 0 0 35px rgba(255,255,255,.02),0 0 0 70px rgba(255,255,255,.015); }
+    .statement-art .star { width: 125px; }
+    .statement-copy h2 { max-width: 620px; margin-bottom: 20px; }
+    .statement-copy p { max-width: 540px; color: #999; font-size: 14px; line-height: 1.9; }
+    .check-list { display: grid; grid-template-columns: 1fr 1fr; gap: 15px 24px; margin: 27px 0 0; padding: 0; list-style: none; }
+    .check-list li { display: flex; align-items: center; gap: 10px; color: #c4c4c4; font-size: 12px; }
+    .check-list svg { flex: 0 0 auto; width: 15px; height: 15px; color: #ededed; }
+
+    .pricing-wrap { display: grid; grid-template-columns: 1fr .85fr; gap: 16px; align-items: stretch; }
+    .price-card { min-height: 330px; padding: clamp(28px,5vw,52px); display: flex; flex-direction: column; justify-content: space-between; border: 1px solid rgba(255,255,255,.16); border-radius: 12px; background: radial-gradient(ellipse at 85% 10%,rgba(255,255,255,.11),transparent 40%),linear-gradient(140deg,#171717,#0a0a0a 67%); }
+    .price-label { color: #aaa; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; }
+    .price { margin: 25px 0 7px; font-family: Manrope,sans-serif; font-size: clamp(54px,7vw,82px); letter-spacing: -.08em; line-height: 1; }
+    .price small { font-size: 15px; letter-spacing: -.03em; vertical-align: 14px; }
+    .price-caption { color: #898989; font-size: 13px; }
+    .price-foot { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 25px; margin-top: 35px; border-top: 1px solid var(--line); color: #a3a3a3; font-size: 12px; }
+    .price-side { padding: 37px; border: 1px solid var(--line); border-radius: 12px; background: #101010; display: flex; flex-direction: column; justify-content: center; }
+    .price-side h3 { margin-bottom: 12px; font-size: 22px; letter-spacing: -.05em; }
+    .price-side p { color: #909090; font-size: 13px; line-height: 1.8; }
+    .mini-line { height: 1px; width: 100%; margin: 17px 0; background: var(--line); }
+    .pix-tag { display: inline-flex; width: fit-content; padding: 8px 11px; border: 1px solid rgba(255,255,255,.17); border-radius: 5px; color: #e9e9e9; font-size: 11px; }
+
+    .process-section { background: #0d0d0d; border-block: 1px solid var(--line); }
+    .process-grid { display: grid; grid-template-columns: repeat(5,1fr); gap: 10px; counter-reset: steps; }
+    .step { min-height: 245px; padding: 24px 20px; position: relative; border: 1px solid var(--line); border-radius: 9px; background: linear-gradient(150deg,rgba(255,255,255,.045),rgba(255,255,255,.008)); counter-increment: steps; }
+    .step::before { content: "0" counter(steps); color: #858585; font-size: 10px; letter-spacing: .1em; }
+    .step::after { content: ""; position: absolute; top: 29px; right: 22px; width: 5px; height: 5px; background: #bdbdbd; border-radius: 50%; box-shadow: 0 0 10px rgba(255,255,255,.7); }
+    .step h3 { margin: 50px 0 11px; font-size: 17px; letter-spacing: -.04em; }
+    .step p { margin: 0; color: #8b8b8b; font-size: 12px; line-height: 1.75; }
+    .process-note { display: flex; align-items: flex-start; gap: 13px; margin-top: 20px; padding: 17px 20px; border: 1px solid rgba(255,255,255,.1); border-radius: 8px; color: #999; background: rgba(255,255,255,.018); font-size: 12px; line-height: 1.7; }
+    .process-note svg { flex: 0 0 auto; width: 17px; height: 17px; color: #ddd; margin-top: 1px; }
+
+    .transparency { display: grid; grid-template-columns: .75fr 1.25fr; gap: 80px; align-items: start; }
+    .transparency h2 { max-width: 420px; }
+    .transparency-content { padding-top: 9px; }
+    .transparency-content p { max-width: 610px; color: #999; font-size: 15px; line-height: 1.9; }
+    .quote-line { width: 100%; height: 1px; margin: 33px 0 24px; background: var(--line); }
+    .signature { display: flex; align-items: center; gap: 13px; color: #bdbdbd; font-size: 12px; }
+    .signature-mark { width: 35px; height: 35px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.2); border-radius: 50%; font-size: 18px; }
+
+    .final-cta { padding: 112px 0 120px; text-align: center; border-top: 1px solid var(--line); background: radial-gradient(ellipse at 50% 100%,rgba(255,255,255,.09),transparent 55%); }
+    .final-cta .eyebrow { justify-content: center; }
+    .final-cta h2 { max-width: 800px; margin: 22px auto 18px; font-size: clamp(42px,6vw,72px); }
+    .final-cta p { max-width: 570px; margin: 0 auto; color: #999; font-size: 14px; line-height: 1.8; }
+    .final-cta .btn { margin-top: 29px; }
+    footer { padding: 29px 0; border-top: 1px solid var(--line); background: #070707; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; color: #777; font-size: 11px; }
+    .footer-inner strong { color: #c4c4c4; font-weight: 500; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a:hover { color: #fff; }
+
+    .whatsapp-float { position: fixed; right: 25px; bottom: 24px; z-index: 50; width: 58px; height: 58px; display: grid; place-items: center; color: #080808; background: #f2f2f0; border: 1px solid rgba(255,255,255,.7); border-radius: 50%; box-shadow: 0 8px 35px rgba(0,0,0,.48),0 0 28px rgba(255,255,255,.13); transition: transform .25s var(--ease), box-shadow .25s ease; }
+    .whatsapp-float:hover { transform: translateY(-5px) scale(1.04); box-shadow: 0 12px 38px rgba(0,0,0,.55),0 0 38px rgba(255,255,255,.2); }
+    .whatsapp-float svg { width: 25px; height: 25px; }
+    .whatsapp-float::before { content: "Fale comigo"; position: absolute; right: 70px; white-space: nowrap; padding: 8px 11px; color: #ddd; background: #161616; border: 1px solid var(--line); border-radius: 5px; font-size: 10px; opacity: 0; transform: translateX(5px); transition: .2s ease; pointer-events: none; }
+    .whatsapp-float:hover::before { opacity: 1; transform: translateX(0); }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .delay-1 { transition-delay: .1s; } .delay-2 { transition-delay: .2s; } .delay-3 { transition-delay: .3s; }
+
+    @media (max-width: 900px) {
+      .hero { min-height: 0; padding: 90px 0 76px; }
+      .hero-inner { grid-template-columns: 1fr .7fr; gap: 10px; }
+      .hero-art { min-height: 340px; }
+      .star { width: 155px; }
+      .section-head { align-items: start; flex-direction: column; gap: 18px; }
+      .process-grid { grid-template-columns: repeat(3,1fr); }
+      .step { min-height: 220px; }
+      .step:nth-child(4),.step:nth-child(5) { min-height: 190px; }
+      .trust-inner { flex-direction: column; justify-content: center; padding: 22px 0; }
+    }
+    @media (max-width: 650px) {
+      .container { width: min(100% - 36px, var(--max)); }
+      .nav { height: 68px; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-cta { display: none; }
+      .nav-links { display: none; position: absolute; left: 18px; right: 18px; top: 76px; padding: 18px; flex-direction: column; align-items: stretch; gap: 0; border: 1px solid var(--line); border-radius: 9px; background: rgba(15,15,15,.97); box-shadow: 0 16px 45px rgba(0,0,0,.5); }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 13px 4px; border-bottom: 1px solid rgba(255,255,255,.07); }
+      .nav-links a:last-child { border-bottom: 0; }
+      .hero { padding: 76px 0 60px; }
+      .hero-inner { grid-template-columns: 1fr; }
+      h1 { max-width: 540px; font-size: clamp(48px,14vw,70px); }
+      .hero-copy { font-size: 14px; }
+      .hero-art { min-height: 260px; margin-top: 7px; }
+      .orbital { width: 280px; }
+      .star { width: 120px; }
+      .star-small { width: 43px; right: calc(50% - 110px); top: 28px; }
+      .star-small.bottom { width: 27px; left: calc(50% - 95px); bottom: 23px; }
+      .hero-note { margin-top: 35px; flex-wrap: wrap; gap: 12px 18px; }
+      .trust-items { width: 100%; justify-content: space-between; gap: 12px; font-size: 11px; }
+      .trust-items span { gap: 5px; }
+      .trust-items b { font-size: 14px; }
+      section.content-section { padding: 82px 0; }
+      .section-head { margin-bottom: 30px; }
+      h2 { font-size: clamp(37px,10vw,52px); }
+      .section-intro { font-size: 13px; }
+      .services-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .service-card:nth-child(n) { grid-column: span 1; min-height: 230px; padding: 18px; }
+      .service-card:first-child,.service-card:last-child { grid-column: span 2; min-height: 205px; }
+      .card-icon { margin: 22px 0 19px; }
+      .service-card h3 { font-size: 16px; }
+      .service-card p { font-size: 11px; }
+      .statement { padding: 76px 0; }
+      .statement-inner { grid-template-columns: 1fr; gap: 35px; }
+      .statement-art { min-height: 220px; }
+      .statement-art .star { width: 100px; }
+      .statement-copy p { font-size: 13px; }
+      .check-list { grid-template-columns: 1fr; gap: 13px; }
+      .pricing-wrap { grid-template-columns: 1fr; }
+      .price-card { min-height: 300px; padding: 28px; }
+      .price-side { padding: 28px; }
+      .process-grid { grid-template-columns: 1fr 1fr; }
+      .step { min-height: 225px; padding: 20px 17px; }
+      .step h3 { margin-top: 38px; font-size: 15px; }
+      .step p { font-size: 11px; }
+      .step:last-child { grid-column: span 2; min-height: 175px; }
+      .step:last-child h3 { margin-top: 25px; }
+      .transparency { grid-template-columns: 1fr; gap: 24px; }
+      .transparency-content p { font-size: 13px; }
+      .final-cta { padding: 80px 0 90px; }
+      .final-cta h2 { font-size: clamp(40px,11vw,58px); }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+      .whatsapp-float { width: 54px; height: 54px; right: 17px; bottom: 17px; }
+    }
+    @media (max-width: 390px) {
+      .container { width: calc(100% - 30px); }
+      .hero-actions .btn { width: 100%; }
+      .trust-items { flex-wrap: wrap; justify-content: center; }
+      .service-card:nth-child(n) { padding: 15px; }
+      .step { padding: 17px 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#inicio" aria-label="Miguel Alves, início"><span class="brand-mark">✳</span><span>Miguel Alves</span></a>
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#servicos">O que eu faço</a>
+        <a href="#valores">Investimento</a>
+        <a href="#processo">Como funciona</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/5581985189035?text=Ol%C3%A1%2C%20Miguel!%20Quero%20conversar%20sobre%20uma%20Landing%20Page." target="_blank" rel="noopener noreferrer">Vamos conversar <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navLinks"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h16M4 17h16"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="eyebrow reveal">Desenvolvimento de Landing Pages</div>
+          <h1 class="reveal delay-1">Seu negócio merece uma <span class="dim">presença digital</span> profissional.</h1>
+          <p class="hero-copy reveal delay-2">Crio páginas profissionais, modernas e estratégicas para apresentar seu negócio, transmitir credibilidade e transformar visitantes em contatos interessados.</p>
+          <div class="hero-actions reveal delay-3">
+            <a class="btn btn-primary" href="https://wa.me/5581985189035?text=Ol%C3%A1%2C%20Miguel!%20Tenho%20interesse%20em%20criar%20uma%20Landing%20Page." target="_blank" rel="noopener noreferrer">Solicitar minha Landing Page <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-secondary" href="#servicos">Conhecer o serviço <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note reveal delay-3"><span><i></i> Projetos personalizados</span><span><i></i> Atendimento direto</span><span><i></i> A partir de R$ 97</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbital"></div>
+          <div class="star"><svg viewBox="0 0 220 220" fill="none"><defs><linearGradient id="starGrad" x1="32" y1="23" x2="187" y2="198" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".3" stop-color="#8b8b8b"/><stop offset=".52" stop-color="#f9f9f9"/><stop offset=".75" stop-color="#5e5e5e"/><stop offset="1" stop-color="#fff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path d="M110 5 C119 67 153 101 215 110 C153 119 119 153 110 215 C101 153 67 119 5 110 C67 101 101 67 110 5Z" fill="url(#starGrad)" opacity=".9" filter="url(#glow)"/><path d="M110 25 C117 75 145 103 195 110 C145 117 117 145 110 195 C103 145 75 117 25 110 C75 103 103 75 110 25Z" stroke="white" stroke-opacity=".7" stroke-width="1.2"/></svg></div>
+          <div class="star star-small"><svg viewBox="0 0 220 220" fill="none"><path d="M110 5 C119 67 153 101 215 110 C153 119 119 153 110 215 C101 153 67 119 5 110 C67 101 101 67 110 5Z" fill="#d8d8d8"/></svg></div>
+          <div class="star star-small bottom"><svg viewBox="0 0 220 220" fill="none"><path d="M110 5 C119 67 153 101 215 110 C153 119 119 153 110 215 C101 153 67 119 5 110 C67 101 101 67 110 5Z" fill="#eee"/></svg></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container trust-inner">
+        <div class="trust-label">Uma página pensada para o seu negócio</div>
+        <div class="trust-items"><span><b>✳</b> Design</span><span><b>⌘</b> Estratégia</span><span><b>↗</b> Contato</span><span><b>▣</b> Responsivo</span></div>
+      </div>
+    </div>
+
+    <section class="content-section" id="servicos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><div class="section-kicker">01 / O que eu faço</div><h2>Uma presença digital<br>à altura do seu negócio.</h2></div>
+          <p class="section-intro">Desenvolvo Landing Pages personalizadas para empresas e profissionais que desejam apresentar seus serviços de forma mais profissional e facilitar o contato com potenciais clientes.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal"><div class="card-index">01 — APRESENTAÇÃO</div><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 13h4M8 16h8"/></svg></div><h3>Design moderno e profissional</h3><p>Uma página visualmente alinhada ao estilo e à identidade do seu negócio.</p></article>
+          <article class="service-card reveal delay-1"><div class="card-index">02 — EXPERIÊNCIA</div><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 18.5h4"/></svg></div><h3>Layout responsivo</h3><p>Experiência adaptada para celulares, tablets e computadores.</p></article>
+          <article class="service-card reveal"><div class="card-index">03 — CONEXÃO</div><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 11.5a7.5 7.5 0 0 1-11.2 6.5L4 19l1.1-4.2A7.5 7.5 0 1 1 20 11.5Z"/><path d="M9 9.5c.5 2 2 3.5 4 4"/></svg></div><h3>Contato pelo WhatsApp</h3><p>Botões de contato direto para facilitar a conversa com seus clientes.</p></article>
+          <article class="service-card reveal delay-1"><div class="card-index">04 — OBJETIVO</div><div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="m12 12 7-7M15 5h4v4"/></svg></div><h3>Estrutura pensada para conversão</h3><p>Conteúdo organizado para destacar o que você oferece e direcionar o visitante à ação desejada.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div class="container statement-inner">
+        <div class="statement-art reveal" aria-hidden="true"><div class="star"><svg viewBox="0 0 220 220" fill="none"><defs><linearGradient id="starGrad2" x1="30" y1="20" x2="190" y2="200"><stop stop-color="#fff"/><stop offset=".5" stop-color="#858585"/><stop offset="1" stop-color="#eee"/></linearGradient></defs><path d="M110 5 C119 67 153 101 215 110 C153 119 119 153 110 215 C101 153 67 119 5 110 C67 101 101 67 110 5Z" fill="url(#starGrad2)"/></svg></div></div>
+        <div class="statement-copy reveal delay-1"><div class="section-kicker">Feita para causar uma boa impressão</div><h2>Seu trabalho merece ser apresentado do jeito certo.</h2><p>Cada projeto é pensado para destacar o que seu negócio oferece, organizar as informações importantes e tornar o próximo passo mais simples para quem visita sua página.</p>
+          <ul class="check-list"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg> Personalização de acordo com seu negócio</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg> Navegação simples e intuitiva</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg> Visual consistente em diferentes telas</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg> Comunicação direta comigo</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section" id="valores">
+      <div class="container">
+        <div class="section-head reveal"><div><div class="section-kicker">02 / Investimento</div><h2>Um projeto que<br>cabe no seu momento.</h2></div><p class="section-intro">Cada negócio tem necessidades diferentes. Por isso, o valor é definido de acordo com o que seu projeto precisa.</p></div>
+        <div class="pricing-wrap">
+          <div class="price-card reveal"><div><div class="price-label">Projetos a partir de</div><div class="price"><small>R$</small> 97<span style="font-size:.42em;letter-spacing:-.04em">,00</span></div><div class="price-caption">Valor inicial para projetos de Landing Page.</div></div><div class="price-foot"><span>Orçamento de acordo com a necessidade do projeto.</span><span aria-hidden="true">↗</span></div></div>
+          <div class="price-side reveal delay-1"><div class="section-kicker">Projetos personalizados</div><h3>Seu projeto pode ir além.</h3><p>O valor final depende da complexidade, quantidade de seções, funcionalidades e necessidades de cada projeto.</p><div class="mini-line"></div><p>Para projetos maiores e mais avançados, também ofereço a possibilidade de parcelamento em até 3 pagamentos mensais via Pix.</p><span class="pix-tag">Até 3 pagamentos mensais via Pix</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section process-section" id="processo">
+      <div class="container">
+        <div class="section-head reveal"><div><div class="section-kicker">03 / Processo</div><h2>Como funciona<br>a contratação?</h2></div><p class="section-intro">Quero que você tenha segurança antes de investir no seu projeto. Por isso, o processo é simples e transparente.</p></div>
+        <div class="process-grid">
+          <article class="step reveal"><h3>Conversamos sobre seu projeto</h3><p>Você me explica o que precisa, apresenta sua ideia e compartilha as informações do seu negócio.</p></article>
+          <article class="step reveal delay-1"><h3>Desenvolvo uma demonstração</h3><p>Nos projetos convencionais, preparo uma demonstração para você conhecer o resultado antes de realizar o pagamento.</p></article>
+          <article class="step reveal delay-2"><h3>Você avalia e solicita ajustes</h3><p>Você pode solicitar até 2 ajustes gratuitos na demonstração. Ajustes adicionais custam R$ 15,00 cada.</p></article>
+          <article class="step reveal delay-1"><h3>Aprovação e pagamento</h3><p>Nos projetos convencionais, você só paga se aprovar a demonstração. Projetos maiores seguem a condição combinada.</p></article>
+          <article class="step reveal delay-2"><h3>Entrega do projeto</h3><p>Após a aprovação e confirmação do pagamento, finalizo e entrego sua Landing Page.</p></article>
+        </div>
+        <div class="process-note reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg><span><strong style="color:#ddd;font-weight:600">Uma condição importante:</strong> em projetos maiores ou mais avançados, é necessário um pagamento inicial de 50% para iniciar o desenvolvimento. O restante é combinado conforme o projeto.</span></div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container transparency">
+        <div class="reveal"><div class="section-kicker">04 / Transparência</div><h2>Você sabe o que está contratando.</h2></div>
+        <div class="transparency-content reveal delay-1"><p>Meu objetivo é que você saiba exatamente o que está contratando, quanto vai pagar e como será o desenvolvimento.</p><p>Cada projeto é tratado individualmente, com comunicação direta comigo do início à entrega. Sem complicação: alinhamos as expectativas, conversamos sobre os detalhes e seguimos com clareza em cada etapa.</p><div class="quote-line"></div><div class="signature"><span class="signature-mark">✳</span><span><strong style="display:block;color:#eee;font-weight:600">Miguel Alves</strong><span style="color:#777">Freelancer de desenvolvimento de Landing Pages</span></span></div></div>
+      </div>
+    </section>
+
+    <section class="final-cta" id="contato">
+      <div class="container reveal"><div class="eyebrow">Vamos conversar?</div><h2>Vamos tirar seu projeto do papel?</h2><p>Se você precisa de uma Landing Page para apresentar seus serviços, fortalecer a presença digital do seu negócio e conquistar novas oportunidades, vamos conversar!</p><a class="btn btn-primary" href="https://wa.me/5581985189035?text=Ol%C3%A1%2C%20Miguel!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20uma%20Landing%20Page." target="_blank" rel="noopener noreferrer">Solicitar orçamento pelo WhatsApp <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span><strong>Miguel Alves</strong> · Freelancer de desenvolvimento de Landing Pages.</span><div class="footer-links"><a href="#inicio">Voltar ao topo ↑</a><a href="https://wa.me/5581985189035" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div></footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5581985189035?text=Ol%C3%A1%2C%20Miguel!%20Quero%20conversar%20sobre%20uma%20Landing%20Page." target="_blank" rel="noopener noreferrer" aria-label="Falar com Miguel pelo WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.2L3 20l1.2-4.6a8.3 8.3 0 1 1 16-3.7Z"/><path d="M9 8.7c.4 2.2 2.1 3.9 4.3 4.5l1.2-1.1 2 1c-.2 1.1-.9 1.8-2 1.8-3.4-.1-6.5-3.2-6.6-6.6 0-1.1.7-1.8 1.8-2l1 2-1.1 1.2"/></svg></a>
+
+  <script>
+    (() => {
+      const menuButton = document.getElementById('menuToggle');
+      const nav = document.getElementById('navLinks');
+      menuButton.addEventListener('click', () => {
+        const open = nav.classList.toggle('open');
+        menuButton.setAttribute('aria-expanded', String(open));
+        menuButton.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      });
+      nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'Abrir menu');
+      }));
+
+      const revealItems = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+        revealItems.forEach(item => observer.observe(item));
+      } else {
+        revealItems.forEach(item => item.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
